@@ -10,20 +10,14 @@ const load = async () => {
     await prisma.product.deleteMany();
     console.log('Deleted records in product table');
 
-    await prisma.$queryRaw`ALTER TABLE Product AUTO_INCREMENT = 1`;
-    console.log('reset product auto increment to 1');
-
-    await prisma.$queryRaw`ALTER TABLE Category AUTO_INCREMENT = 1`;
-    console.log('reset category auto increment to 1');
-
-    await prisma.category.createMany({
-      data: categories,
-    });
+    for (const category of categories) {
+      await prisma.category.create({ data: category });
+    }
     console.log('Added category data');
 
-    await prisma.product.createMany({
-      data: products,
-    });
+    for (const product of products) {
+      await prisma.product.create({ data: product });
+    }
     console.log('Added product data');
   } catch (e) {
     console.error(e);
