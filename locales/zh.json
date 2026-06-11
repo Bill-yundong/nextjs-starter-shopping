@@ -1,0 +1,38 @@
+{
+  "site": {
+    "title": "Next.js 商店",
+    "pageTitle": "Next.js 商店",
+    "description": "全球最热门商品尽在于此"
+  },
+  "home": {
+    "heading": "Next.js 商店",
+    "tagline": "🔥 全球最热门商品尽在于此 🔥"
+  },
+  "nav": {
+    "home": "首页",
+    "language": "语言"
+  },
+  "products": {
+    "1": {
+      "name": "酷炫头盔",
+      "description": "一款精美时尚的头盔"
+    },
+    "2": {
+      "name": "灰色T恤",
+      "description": "一件舒适好穿的T恤衫"
+    },
+    "3": {
+      "name": "时尚袜子",
+      "description": "一双酷炫舒适的袜子"
+    },
+    "4": {
+      "name": "卫衣",
+      "description": "一件酷炫舒适的卫衣"
+    }
+  },
+  "categories": {
+    "1": "帽子",
+    "2": "袜子",
+    "3": "上衣"
+  }
+}

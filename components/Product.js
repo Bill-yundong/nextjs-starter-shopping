@@ -1,7 +1,12 @@
 import Image from 'next/image';
+import { useTranslation } from '../lib/i18n';
 
 export default function Product({ product }) {
-  const { name, description, price, image, category } = product;
+  const { t } = useTranslation();
+  const { id, price, image, category } = product;
+  const name = t(`products.${id}.name`);
+  const description = t(`products.${id}.description`);
+  const categoryName = t(`categories.${category.id}`);
 
   return (
     <div
@@ -23,7 +28,7 @@ export default function Product({ product }) {
       </div>
       <div className="px-6 pt-4 pb-2">
         <span className="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">
-          {category.name}
+          {categoryName}
         </span>
       </div>
     </div>

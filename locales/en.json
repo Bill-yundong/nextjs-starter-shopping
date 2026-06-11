@@ -1,0 +1,38 @@
+{
+  "site": {
+    "title": "Next.js Store",
+    "pageTitle": "Next.js Store",
+    "description": "Shop from the hottest items in the world"
+  },
+  "home": {
+    "heading": "Next.js Starter",
+    "tagline": "🔥 Shop from the hottest items in the world 🔥"
+  },
+  "nav": {
+    "home": "Home",
+    "language": "Language"
+  },
+  "products": {
+    "1": {
+      "name": "Cool helmet.",
+      "description": "A nice helmet to wear on your head"
+    },
+    "2": {
+      "name": "Grey T-Shirt",
+      "description": "A nice shirt that you can wear on your body"
+    },
+    "3": {
+      "name": "Socks",
+      "description": "Cool socks that you can wear on your feet"
+    },
+    "4": {
+      "name": "Sweatshirt",
+      "description": "Cool sweatshirt that you can wear on your body"
+    }
+  },
+  "categories": {
+    "1": "Hats",
+    "2": "Socks",
+    "3": "Shirts"
+  }
+}
