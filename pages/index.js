@@ -1,6 +1,6 @@
 import Head from 'next/head';
 import Product from '../components/Product';
-import prisma from '../lib/prisma';
+import { products as productsData, categories } from '../prisma/data';
 
 export default function Home({ products }) {
   return (
@@ -29,16 +29,9 @@ export default function Home({ products }) {
 }
 
 export async function getStaticProps(context) {
-  const data = await prisma.product.findMany({
-    include: {
-      category: true,
-    },
-  });
-
-  //convert decimal value to string to pass through as json
-  const products = data.map((product) => ({
+  const products = productsData.map((product) => ({
     ...product,
-    price: product.price.toString(),
+    category: categories.find((cat) => cat.id === product.category_id),
   }));
   return {
     props: { products },
