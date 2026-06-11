@@ -1,0 +1,30 @@
+{
+  "siteTitle": "PlanetScale Next.js Quickstart",
+  "siteDescription": "PlanetScale Quickstart for Next.js",
+  "heading": "Next.js Starter",
+  "tagline": "🔥 Shop from the hottest items in the world 🔥",
+  "language": "Language",
+  "categories": {
+    "hats": "Hats",
+    "socks": "Socks",
+    "shirts": "Shirts"
+  },
+  "products": {
+    "coolHelmet": {
+      "name": "Cool Helmet",
+      "description": "A nice helmet to wear on your head"
+    },
+    "greyTShirt": {
+      "name": "Grey T-Shirt",
+      "description": "A nice shirt that you can wear on your body"
+    },
+    "socks": {
+      "name": "Socks",
+      "description": "Cool socks that you can wear on your feet"
+    },
+    "sweatshirt": {
+      "name": "Sweatshirt",
+      "description": "Cool sweatshirt that you can wear on your body"
+    }
+  }
+}

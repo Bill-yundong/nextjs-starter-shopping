@@ -1,0 +1,30 @@
+{
+  "siteTitle": "PlanetScale Next.js Démarrage Rapide",
+  "siteDescription": "Guide de démarrage rapide PlanetScale pour Next.js",
+  "heading": "Next.js Démarrage",
+  "tagline": "🔥 Achetez les articles les plus tendance du monde 🔥",
+  "language": "Langue",
+  "categories": {
+    "hats": "Chapeaux",
+    "socks": "Chaussettes",
+    "shirts": "Chemises"
+  },
+  "products": {
+    "coolHelmet": {
+      "name": "Casque Cool",
+      "description": "Un beau casque à porter sur la tête"
+    },
+    "greyTShirt": {
+      "name": "T-shirt Gris",
+      "description": "Un beau t-shirt que vous pouvez porter sur le corps"
+    },
+    "socks": {
+      "name": "Chaussettes",
+      "description": "Des chaussettes cool à porter aux pieds"
+    },
+    "sweatshirt": {
+      "name": "Sweat-shirt",
+      "description": "Un sweat-shirt cool à porter sur le corps"
+    }
+  }
+}

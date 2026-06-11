@@ -1,0 +1,30 @@
+{
+  "siteTitle": "PlanetScale Next.js クイックスタート",
+  "siteDescription": "PlanetScale Next.js クイックスタートガイド",
+  "heading": "Next.js スターター",
+  "tagline": "🔥 世界で最もホットな商品を購入しよう 🔥",
+  "language": "言語",
+  "categories": {
+    "hats": "帽子",
+    "socks": "靴下",
+    "shirts": "シャツ"
+  },
+  "products": {
+    "coolHelmet": {
+      "name": "クールヘルメット",
+      "description": "頭にかぶるかっこいいヘルメット"
+    },
+    "greyTShirt": {
+      "name": "グレーTシャツ",
+      "description": "体に身につける素敵なシャツ"
+    },
+    "socks": {
+      "name": "ソックス",
+      "description": "足に履くかっこいいソックス"
+    },
+    "sweatshirt": {
+      "name": "スウェットシャツ",
+      "description": "体に身につけるクールなスウェットシャツ"
+    }
+  }
+}

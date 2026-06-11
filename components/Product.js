@@ -1,7 +1,9 @@
 import Image from 'next/image';
+import { useTranslation } from 'next-i18next';
 
 export default function Product({ product }) {
-  const { name, description, price, image, category } = product;
+  const { nameKey, descriptionKey, price, image, category } = product;
+  const { t } = useTranslation('common');
 
   return (
     <div
@@ -14,16 +16,16 @@ export default function Product({ product }) {
         height={250}
         objectFit="cover"
         src={image}
-        alt={name}
+        alt={t(nameKey)}
       />
       <div className="px-6 py-4">
-        <div className="font-bold text-xl mb-2">{name}</div>
-        <p className="text-gray-700 text-base">{description}</p>
+        <div className="font-bold text-xl mb-2">{t(nameKey)}</div>
+        <p className="text-gray-700 text-base">{t(descriptionKey)}</p>
         <p className="text-gray-900 text-xl">${price}</p>
       </div>
       <div className="px-6 pt-4 pb-2">
         <span className="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">
-          {category.name}
+          {t(category.nameKey)}
         </span>
       </div>
     </div>

@@ -1,0 +1,30 @@
+{
+  "siteTitle": "PlanetScale Next.js 快速入门",
+  "siteDescription": "PlanetScale Next.js 快速入门指南",
+  "heading": "Next.js 入门版",
+  "tagline": "🔥 选购全球最热门的商品 🔥",
+  "language": "语言",
+  "categories": {
+    "hats": "帽子",
+    "socks": "袜子",
+    "shirts": "上衣"
+  },
+  "products": {
+    "coolHelmet": {
+      "name": "酷炫头盔",
+      "description": "一款可以戴在头上的好看头盔"
+    },
+    "greyTShirt": {
+      "name": "灰色T恤",
+      "description": "一件可以穿在身上的好看T恤"
+    },
+    "socks": {
+      "name": "袜子",
+      "description": "可以穿在脚上的酷炫袜子"
+    },
+    "sweatshirt": {
+      "name": "卫衣",
+      "description": "可以穿在身上的酷炫卫衣"
+    }
+  }
+}

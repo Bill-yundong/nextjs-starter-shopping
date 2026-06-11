@@ -1,0 +1,30 @@
+{
+  "siteTitle": "PlanetScale Next.js Inicio Rápido",
+  "siteDescription": "Guía de inicio rápido de PlanetScale para Next.js",
+  "heading": "Next.js Inicio",
+  "tagline": "🔥 Compra los artículos más populares del mundo 🔥",
+  "language": "Idioma",
+  "categories": {
+    "hats": "Sombreros",
+    "socks": "Calcetines",
+    "shirts": "Camisas"
+  },
+  "products": {
+    "coolHelmet": {
+      "name": "Casco Genial",
+      "description": "Un bonito casco para llevar en la cabeza"
+    },
+    "greyTShirt": {
+      "name": "Camiseta Gris",
+      "description": "Una bonita camisa que puedes llevar en el cuerpo"
+    },
+    "socks": {
+      "name": "Calcetines",
+      "description": "Calcetines geniales para llevar en los pies"
+    },
+    "sweatshirt": {
+      "name": "Sudadera",
+      "description": "Una sudadera genial para llevar en el cuerpo"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "siteTitle": "PlanetScale Next.js 퀵스타트",
+  "siteDescription": "PlanetScale Next.js 퀵스타트 가이드",
+  "heading": "Next.js 스타터",
+  "tagline": "🔥 전 세계에서 가장 핫한 상품을 쇼핑하세요 🔥",
+  "language": "언어",
+  "categories": {
+    "hats": "모자",
+    "socks": "양말",
+    "shirts": "셔츠"
+  },
+  "products": {
+    "coolHelmet": {
+      "name": "쿨 헬멧",
+      "description": "머리에 쓸 수 있는 멋진 헬멧"
+    },
+    "greyTShirt": {
+      "name": "그레이 티셔츠",
+      "description": "몸에 입을 수 있는 예쁜 셔츠"
+    },
+    "socks": {
+      "name": "양말",
+      "description": "발에 신을 수 있는 멋진 양말"
+    },
+    "sweatshirt": {
+      "name": "스웨트셔츠",
+      "description": "몸에 입을 수 있는 멋진 스웨트셔츠"
+    }
+  }
+}
