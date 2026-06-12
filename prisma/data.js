@@ -24,6 +24,7 @@ const products = [
     price: '19.95',
     image: '/images/helmet.jpg',
     category_id: 1,
+    stock: 50,
   },
   {
     id: 2,
@@ -32,6 +33,7 @@ const products = [
     price: '22.95',
     image: '/images/shirt.jpg',
     category_id: 3,
+    stock: 3,
   },
   {
     id: 3,
@@ -40,6 +42,7 @@ const products = [
     price: '12.95',
     image: '/images/socks.jpg',
     category_id: 2,
+    stock: 0,
   },
   {
     id: 4,
@@ -48,6 +51,7 @@ const products = [
     price: '12.95',
     image: '/images/sweatshirt.jpg',
     category_id: 3,
+    stock: 20,
   },
 ];
 

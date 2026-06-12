@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx prisma:*)",
+      "Bash(npx --package=prisma@5 prisma --version)",
+      "Bash(npx:*)",
+      "Bash(ls -la /Users/yundongsoftware/Documents/projects/ccrl/ccrl005669/repo/.env*)",
+      "Bash(DATABASE_URL=\"file:./dev.db\" npx --package=prisma@5 prisma migrate dev --name add-stock-field)"
+    ]
+  }
+}
